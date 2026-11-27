@@ -1,4 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <PropertyList>
   <path>muro_dhaka-88b782c24-section-519-0.osgb</path>
+  <effect>
+    <inherits-from>Models/ZBNY2/alpha-cutout</inherits-from>
+    <default type="bool">true</default>
+    <parameters>
+      <alpha-cutoff type="float">0.39</alpha-cutoff>
+    </parameters>
+  </effect>
 </PropertyList>

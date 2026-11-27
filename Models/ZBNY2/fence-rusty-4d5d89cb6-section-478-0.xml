@@ -1,4 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <PropertyList>
   <path>fence-rusty-4d5d89cb6-section-478-0.osgb</path>
+  <effect>
+    <inherits-from>Models/ZBNY2/wire-mesh</inherits-from>
+    <default type="bool">true</default>
+  </effect>
 </PropertyList>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PropertyList>
+  <name>Models/ZBNY2/wire-mesh</name>
+  <inherits-from>Effects/model-transparent</inherits-from>
+  <!-- Retain fractional wire coverage at distance. Draw after opaque surfaces and depth-test against them. -->
+  <parameters>
+    <render-bin>
+      <bin-number type="int">10</bin-number>
+      <bin-name>DepthSortedBin</bin-name>
+    </render-bin>
+  </parameters>
+  <technique n="5">
+    <pass>
+      <blend>
+        <active type="bool">true</active>
+        <mode type="bool">true</mode>
+        <source>src-alpha</source>
+        <destination>one-minus-src-alpha</destination>
+      </blend>
+      <depth>
+        <function>lequal</function>
+        <write-mask type="bool">false</write-mask>
+      </depth>
+      <rendering-hint>transparent</rendering-hint>
+    </pass>
+  </technique>
+  <technique n="11">
+    <pass>
+      <blend>
+        <active type="bool">true</active>
+        <mode type="bool">true</mode>
+        <source>src-alpha</source>
+        <destination>one-minus-src-alpha</destination>
+      </blend>
+      <depth>
+        <function>lequal</function>
+        <write-mask type="bool">false</write-mask>
+      </depth>
+      <rendering-hint>transparent</rendering-hint>
+    </pass>
+  </technique>
+  <technique n="13">
+    <pass>
+      <blend>
+        <active type="bool">true</active>
+        <mode type="bool">true</mode>
+        <source>src-alpha</source>
+        <destination>one-minus-src-alpha</destination>
+      </blend>
+      <depth>
+        <function>lequal</function>
+        <write-mask type="bool">false</write-mask>
+      </depth>
+      <rendering-hint>transparent</rendering-hint>
+    </pass>
+  </technique>
+</PropertyList>

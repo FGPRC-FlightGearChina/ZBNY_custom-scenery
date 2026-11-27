@@ -2,12 +2,15 @@
 <PropertyList>
   <name>Models/ZBNY2/alpha-cutout</name>
   <inherits-from>Effects/model-default</inherits-from>
+  <parameters>
+    <alpha-cutoff type="float">0.5</alpha-cutoff>
+  </parameters>
   <!-- Discarded texels reveal the scene behind them. Surviving pixels write opaque color and depth. -->
   <technique n="5">
     <pass>
       <alpha-test>
         <comparison>greater</comparison>
-        <reference type="float">0.5</reference>
+        <reference><use>alpha-cutoff</use></reference>
       </alpha-test>
       <blend>
         <active type="bool">true</active>
@@ -20,7 +23,7 @@
     <pass>
       <alpha-test>
         <comparison>greater</comparison>
-        <reference type="float">0.5</reference>
+        <reference><use>alpha-cutoff</use></reference>
       </alpha-test>
       <blend>
         <active type="bool">true</active>
@@ -33,7 +36,7 @@
     <pass>
       <alpha-test>
         <comparison>greater</comparison>
-        <reference type="float">0.5</reference>
+        <reference><use>alpha-cutoff</use></reference>
       </alpha-test>
       <blend>
         <active type="bool">true</active>
